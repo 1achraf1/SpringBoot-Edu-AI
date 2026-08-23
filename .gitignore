@@ -32,5 +32,4 @@ build/
 ### VS Code ###
 .vscode/
 # API Keys and Secrets (Very Important)
-application.properties
 .env

@@ -1,0 +1,16 @@
+services:
+  pedagogy-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pedagogy-ai-app
+    ports:
+      - "8080:8080"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - pedagogy-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  pedagogy-data:

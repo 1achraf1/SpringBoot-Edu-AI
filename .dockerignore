@@ -1,0 +1,14 @@
+.git
+.gitignore
+.dockerignore
+target/
+.mvn/
+mvnw
+mvnw.cmd
+.classpath
+.project
+.settings/
+.factorypath
+data/
+*.log
+*.db
