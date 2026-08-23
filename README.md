@@ -15,7 +15,7 @@
 ### 🧠 Generative AI & RAG Engine
 - **Course-Grounded Quiz Generation**: Breaks course content into chunked text representations (`CourseChunk`) and uses RAG to ground generated questions in actual class material.
 - **Google Gemini API Integration**: Direct integration via `GeminiService` & `AiAgentService` for automated multi-choice question generation.
-- **Fault-Tolerant Architecture**: Built-in fallback mock service (`MockQuizService`) ensures seamless operation even if offline or API limits are reached.
+
 
 ### 👥 Role-Based Access Control (RBAC)
 - 🛡️ **Super Admin (`ADMIN`)**: System-wide analytics dashboard, full management of teachers and students, platform oversight.
