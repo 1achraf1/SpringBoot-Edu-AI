@@ -162,7 +162,7 @@ public class TeacherController {
             return "redirect:/teacher/dashboard?error=access_denied";
         }
         
-        String prompt = "Based on the text below, generate 5 multiple choice questions. " +
+        String prompt = "Based on the text below, generate 10 multiple choice questions. " +
                         "Output strictly as a JSON array of objects with keys: " +
                         "questionText, optionA, optionB, optionC, optionD, correctAnswer (A/B/C/D). " +
                         "Text: " + course.getContent();
